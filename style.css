@@ -1,0 +1,168 @@
+/* --- Global Styles --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.head {
+  width: 100%;
+  background-color: #14181c;
+  border-bottom: 1px solid #2c3440;
+  padding: 15px 0; /* Vertical padding only */
+}
+
+/* --- Centering Container --- */
+.header-container {
+  max-width: 950px; /* Letterboxd's standard content width */
+  margin: 0 auto;   /* This centers the whole header content */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+/* --- Logo & Site Name --- */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.logo img {
+  height: 40px;
+  padding: 1px;
+}
+
+.site-name {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 26px;
+  font-weight: 900;
+  color: #ffffff;
+  text-transform: lowercase; /* Authentic Letterboxd style */
+  letter-spacing: -1px;
+}
+
+/* --- Navigation --- */
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.navbutton {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #9ab;
+  text-decoration: none;
+  margin-left: 15px;
+  transition: color 0.2s;
+}
+
+
+
+.nav a:hover {
+  color: #fff;
+}
+
+/* --- The "+ LOG" Button --- */
+.log-button {
+  background-color: #00ac1c; /* Iconic Letterboxd Green */
+  color: #fff;
+  border: none;
+  border-radius: 3px;
+  padding: 6px 12px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-left: 25px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.log-button:hover {
+  background-color: #028b19; /* Slightly darker on hover */
+}
+
+/* --- Footer Styling --- */
+.netflix-footer {
+  background-color: #171c22; /* Letterboxd dark footer blue-grey */
+  color: #9ab; /* Muted text color */
+  padding: 30px 0 30px 0;
+  font-family: 'Inter', sans-serif;
+  border-top: 1px solid #2c3440;
+}
+
+.footer-inner {
+  max-width: 950px; /* Centering content with the header */
+  margin: 0 auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr; /* First column is wider for the logo/desc */
+  gap: 40px;
+}
+
+/* Column Headers */
+.footer-col h3 {
+  font-family: 'Lora', Georgia, serif; /* Using the serif font for the brand name */
+  font-size: 1.5rem;
+  color: #fff;
+  margin-bottom: 10px;
+  text-transform: lowercase; /* Matching the logo style */
+  letter-spacing: -1px;
+}
+
+.footer-col h4 {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.75rem;
+  color: #fff;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-weight: 700;
+}
+
+/* Footer Content & Links */
+.footer-col p {
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: #9ab;
+  max-width: 250px;
+}
+
+.footer-col a {
+  display: block;
+  color: #678; /* Slightly darker grey for links */
+  text-decoration: none;
+  font-size: 0.85rem;
+  margin-bottom: 10px;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.footer-col a:hover {
+  color: #fff; /* Links turn white on hover like Letterboxd */
+}
+
+/* Footer Bottom Credit */
+.footer-bottom {
+  max-width: 950px;
+  margin: 40px auto 0 auto;
+  padding: 20px 20px 0 20px;
+  text-align: left; /* Letterboxd usually aligns this left or center */
+  font-size: 0.75rem;
+  color: #678;
+  border-top: 1px solid #2c3440;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .footer-inner {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+}
